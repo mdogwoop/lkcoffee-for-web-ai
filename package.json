@@ -1,0 +1,14 @@
+{
+  "name": "lkcoffee-mcp-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "部署在 Cloudflare Worker 上的瑞幸咖啡远程 MCP 代理，通过 ?apikeys= 传递令牌",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^3.99.0"
+  }
+}

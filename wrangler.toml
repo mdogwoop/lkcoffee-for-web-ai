@@ -1,0 +1,8 @@
+name = "lkcoffee-mcp-proxy"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+# 可选：绑定自定义域名（在 Cloudflare 控制台或此处配置）
+# routes = [
+#   { pattern = "mcp.example.com", custom_domain = true }
+# ]
