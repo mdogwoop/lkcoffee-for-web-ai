@@ -1,4 +1,4 @@
-name = "lkcoffee-mcp-proxy"
+name = "lkcoffee-for-web-ai"
 main = "src/index.js"
 compatibility_date = "2025-01-01"
 
